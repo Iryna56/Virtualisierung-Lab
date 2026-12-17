@@ -1,0 +1,25 @@
+# Virtuelle Festplatten, Prüfpunkte und Installationsmedien
+*.vhd
+*.vhdx
+*.avhd
+*.avhdx
+*.vdi
+*.vmdk
+*.iso
+*.vmcx
+*.vmrs
+*.vmgs
+
+# Lokale Zugangsdaten
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+
+# Temporäre Dateien und Betriebssystemdateien
+*.tmp
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
